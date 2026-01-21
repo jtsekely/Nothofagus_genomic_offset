@@ -9,9 +9,18 @@ Four scripts are provided:
 - 03: Run genomic offset (LFMM's genetic gap and Gradient Forest). 
 - 04: Create figures
 
+Some input files are also provided, intended to recreate this analysis or for learning purposes. 
+
+- Environment folder: Already-extracted data from the CHELSA files and created Ensemble means
+- Genetic folder: .bim and imputed .lfmm file, and the list of candiate SNPs from the first paper
+- Geographic folder: metadata for sampled trees
+- SD_Argentina: Species distribution map for Argentina forests only in WGS84 (shapefile)
+- GO_results_with_elev.zip: Outputs from the offset analyses, including extracted elevation data
+
+Raw data for this study was initially published with the first paper in the project: https://doi.org/10.1002/ppp3.10504 
+and raw data is available here: https://doi.org/10.5281/zenodo.7930351 
+
 All code is run in R. No new functions were created, and in some cases you will need to source code chunks from other 
 authors' Githubs (sources are provided)
 
-Input datasets are also provided, intended to recreate the analysis or learn how the pipeline works. Raw data 
-for this study was initially published with the first paper in the project: https://doi.org/10.1002/ppp3.10504 
-and raw data is uploaded here: https://doi.org/10.5281/zenodo.7930351 
+

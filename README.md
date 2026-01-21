@@ -4,10 +4,10 @@ This is the pipeline used to run the genomic offset analysis for the tree specie
 
 Four scripts are provided:
 
-01: Extract climate data from CHELSA files and create ensemble means
-02: Run LFMM2 genotype-environment association analysis to identify potential candidate SNPs
-03: Run genomic offset (LFMM's genetic gap and Gradient Forest). 
-04: Create figures
+- 01: Extract climate data from CHELSA files and create ensemble means
+- 02: Run LFMM2 genotype-environment association analysis to identify potential candidate SNPs
+- 03: Run genomic offset (LFMM's genetic gap and Gradient Forest). 
+- 04: Create figures
 
 All code is run in R. No new functions were created, and in some cases you will need to source code chunks from other 
 authors' Githubs (sources are provided)

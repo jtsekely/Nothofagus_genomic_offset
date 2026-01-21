@@ -1,0 +1,21 @@
+site.num,Site.area,El.class,elevation,latitude,longitude
+1,Epulaufquen,ungrouped,1511,-36.8321,-71.1134
+2,San Martín dl Andes,high,1478,-40.1263,-71.4886
+3,San Martín dl Andes,low,1253,-40.1281,-71.4799
+4,Cerro Otto,high,1382,-41.1482,-71.3783
+5,Cerro Otto,low,1146,-41.1512,-71.3658
+6,La Hoya,ungrouped,1442,-42.8341,-71.2592
+7,Trevelin,high,1360,-43.0565,-71.5877
+8,Trevelin,middle,1312,-43.0548,-71.5847
+9,Trevelin,low,1085,-43.0663,-71.574
+10,Lago Guacho,high,1314,-43.8121,-71.4513
+11,Lago Guacho,low,1162,-43.823,-71.4629
+12,José de San Martín,ungrouped,1317,-43.8281,-70.757
+13,El Triana,high,915,-45.6044,-71.7387
+14,El Triana,low,729,-45.6119,-71.7181
+15,El Chaltén,high,670,-49.0749,-72.9001
+16,El Chaltén,low,505,-49.0986,-72.9007
+17,El Calafate,high,614,-50.4683,-72.9687
+18,El Calafate,low,295,-50.4729,-72.979
+19,Ushuaia,high,326,-54.8191,-68.5575
+20,Ushuaia,low,20,-54.8223,-68.5675

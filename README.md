@@ -1,6 +1,7 @@
 # *Nothofagus pumilio* genomic offset analysis
 
-This is the pipeline used to run the genomic offset analysis for the tree species *Nothofagus pumilio*.
+This is the pipeline used to run the genomic offset analysis for the tree species *Nothofagus pumilio*: Sekely, J., P.Marchelli, M. V.Arana, et al. 2026. “A Mosaic of Future Maladaptation Predicted for the Widespread Tree Nothofagus pumilio.” Evolutionary Applications19, no. 3: e70227. https://doi.org/10.1111/eva.70227. Please cite this paper if you use these materials.
+
 
 Four scripts are provided:
 
